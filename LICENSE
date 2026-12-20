@@ -1,0 +1,29 @@
+Sleepy Vault: licence
+
+Copyright (c) 2026 The Sleepy Labs. All rights reserved, except for what is allowed here.
+
+You may, free of charge:
+  - use Sleepy Vault on as many computers as you like, at home and at work;
+  - make copies of it, and give them to others, as long as they are complete and unchanged, this licence comes with
+    them, and you don't ask money for them.
+
+You may not:
+  - sell Sleepy Vault, rent it out, or make it part of something people pay for;
+  - change it and pass the changed version on;
+  - say or suggest that somebody else made it, or that The Sleepy Labs stands behind what you do with it.
+
+Your backups are yours. This licence says nothing about your files, and you can open your backups without Sleepy Vault
+(each backup has a RESTORE.txt that says how).
+
+Parts by others: Sleepy Vault contains open-source software, fonts and icons made by others. They keep their own
+licences, which are in THIRD-PARTY-LICENSES.txt. Where those give you more rights to a part, you have those rights.
+rclone, which Sleepy Vault uses to reach a cloud or a server, is a separate program with its own (MIT) licence.
+
+No warranty: Sleepy Vault is free and comes as it is, without any promise that it has no faults or suits your purpose.
+Keep more than one copy of files that matter, and try now and then whether you can restore them. As far as the law
+allows, The Sleepy Labs is not liable for lost files or any other damage from using Sleepy Vault or not being able to
+use it. Some rights can't be excluded by law, for example under the Australian Consumer Law; nothing here takes those
+away.
+
+This licence ends if you don't keep to it. Questions, or want to do something that isn't allowed here?
+support@thesleepylabs.com
