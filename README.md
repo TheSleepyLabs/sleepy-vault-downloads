@@ -1,6 +1,7 @@
 # Sleepy Vault
 
-Locked backups of your computer, on your own drive and in the cloud you choose. For Windows, Linux and Mac.
+Locked backups of your computer, on your own drive and in the cloud you choose. For Windows, Linux and Mac, and as a preview
+for Android phones and tablets.
 
 ![The dashboard of Sleepy Vault](pictures/dashboard.png)
 
@@ -32,11 +33,13 @@ Click the file for your computer. These links always give the newest version; wh
 | **Linux**, most systems, nothing to install | [`Sleepy-Vault-Linux.AppImage`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Linux.AppImage) | Allow it to run, open it. [Steps](#linux-the-appimage) |
 | **Ubuntu, Debian 12, Mint, Pop!_OS** | [`Sleepy-Vault-Linux.deb`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Linux.deb) | Install it. [Steps](#linux-install-it) |
 | **Fedora, Nobara, openSUSE Tumbleweed** | [`Sleepy-Vault-Linux.rpm`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Linux.rpm) | Install it. [Steps](#linux-install-it) |
+| **Android 8 or newer** (phones and tablets), preview | [`Sleepy-Vault-Android.apk`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Android.apk) | Open it on the phone. [Steps](#android-preview) |
 
 Two more, for those who want them: [`Sleepy-Vault-Windows-Portable.exe`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Windows-Portable.exe) is the Windows app without an installer, and
 [`Sleepy-Vault-Linux.tar.gz`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Linux.tar.gz) installs on Linux without admin rights (unpack it, run `./install.sh`).
 
 A Mac needs macOS 11 or newer. Linux needs a 64-bit Intel or AMD processor and a system from 2022 or later (glibc 2.35).
+Android needs version 8 or newer.
 
 **Your computer will warn you.** Microsoft and Apple show a warning for every app whose maker hasn't bought a certificate
 from or through them, and we haven't. The steps below say what you'll see. Only go on if you got the file from this page;
@@ -95,6 +98,38 @@ sudo zypper install --allow-unsigned-rpm ./Sleepy-Vault-Linux.rpm # openSUSE
 
 Sleepy Vault is then in your app menu. The packages aren't signed, so your software centre may warn about that.
 
+## Android (preview)
+
+One file for all phones and tablets with **Android 8 or newer**: [`Sleepy-Vault-Android.apk`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/Sleepy-Vault-Android.apk).
+
+**Preview: not tested on real phones yet.** It has only been tried on test phones (Android's emulator on a computer), on
+Android 8 and Android 16. Those test phones use a computer's chip; on the ARM chip real phones use, only the backup
+engine and the cloud tool were checked, not the whole app. Real cloud accounts are untested too (only a test server of our own). Small phones (about 3 GB of
+memory or less) may need several tries: Android can end the app in the middle of a big backup to free memory, and Sleepy Vault
+then tries again by itself. Try a small backup and a restore first, and tell us how it went.
+
+1. Open this page on your phone and tap the file. If the browser warns about this kind of file, choose **Download anyway**.
+2. Open the downloaded file. Android first asks whether your browser may install apps ("install unknown apps"): tap **Settings**,
+   switch on **Allow from this source**, go back and tap **Install**.
+3. **Google Play Protect** may warn you, because the app isn't from the Play Store. Tap **More details**, then **Install anyway**
+   (on some phones: **Install without scanning**).
+4. Open Sleepy Vault, let it see your files (**Allow access to manage all files**) and pick a password. Write it down: nobody
+   can open your backups without it, us included.
+
+Backups made on the phone open on a computer with Sleepy Vault, and the other way round, with the same password.
+
+**Is it really ours?** Every Sleepy Vault for Android is signed with the same certificate. Its SHA-256 fingerprint is:
+
+```
+BF:AE:D2:45:25:9B:52:6B:A4:FD:E2:88:CE:C8:3D:0C:26:3C:25:EA:13:81:E1:05:3F:34:A2:B5:83:AE:16:58
+```
+
+With Android's build tools on a computer, `apksigner verify --print-certs Sleepy-Vault-Android.apk` shows it. If it ever shows a
+different one, don't install that file.
+
+**Update:** download the new file and install it over the old one. Your settings and backups stay.
+**Uninstall:** Settings > Apps > Sleepy Vault > Uninstall. Backups you saved on the phone's storage or in a cloud stay.
+
 ## Is it the real file?
 
 Every release has a file [`SHA256SUMS.txt`](https://github.com/TheSleepyLabs/sleepy-vault-downloads/releases/latest/download/SHA256SUMS.txt) with a fingerprint of each download. Work out the fingerprint of your file and
@@ -105,6 +140,7 @@ compare the two:
 | Windows (PowerShell) | `Get-FileHash .\Sleepy-Vault-Windows-Setup.exe` |
 | Mac (Terminal) | `shasum -a 256 Sleepy-Vault-Mac.dmg` |
 | Linux (terminal) | `sha256sum -c SHA256SUMS.txt --ignore-missing` (compares by itself and says OK) |
+| Android | Check the file on a computer, the same way, or check its certificate ([see above](#android-preview)) |
 
 If they're different, delete the file and download it again.
 
@@ -154,7 +190,8 @@ your password.
 
 Free to use, at home and at work. You may share it unchanged and for free; you may not sell it or pass it off as your own. The
 full text is in [LICENSE](LICENSE). Parts made by others keep their own licences:
-[THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+[THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt), and for the Android app
+[THIRD-PARTY-LICENSES-ANDROID.txt](THIRD-PARTY-LICENSES-ANDROID.txt).
 
 Not affiliated with Proton AG, Google, Microsoft, Dropbox, MEGA, Apple or rclone.
 

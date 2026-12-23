@@ -20,9 +20,21 @@ Locked backups of your computer, on your own drive and in the cloud you choose. 
 | Fedora, Nobara, openSUSE Tumbleweed | `Sleepy-Vault-Linux.rpm` |
 | Windows without an installer | `Sleepy-Vault-Windows-Portable.exe` |
 | Linux without admin rights | `Sleepy-Vault-Linux.tar.gz` |
+| Android 8 or newer, phones and tablets (preview) | `Sleepy-Vault-Android.apk` |
 
 Windows and Mac warn about an unknown maker, because the app isn't signed with a bought certificate. The README says what you'll
 see and what to click. `SHA256SUMS.txt` has the fingerprints of the files.
+
+**New: Sleepy Vault for Android (preview)**
+
+- The same locked backups on a phone or tablet: back up, check, restore, schedule, and the same clouds. Backups open on a
+  computer and the other way round, with the same password.
+- **Preview: not tested on real phones yet**, only on test phones (Android's emulator on a computer), Android 8 and 16.
+  On the ARM chip real phones use, only the backup engine and the cloud tool were checked, not the whole app.
+  Real cloud accounts are untested. Small phones (about 3 GB of memory or less) may need several tries for a big backup.
+- Not from the Play Store, so Android asks you to allow installs from your browser, and Play Protect may warn. The README says
+  what to tap.
+- Signed with certificate SHA-256 `BF:AE:D2:45:25:9B:52:6B:A4:FD:E2:88:CE:C8:3D:0C:26:3C:25:EA:13:81:E1:05:3F:34:A2:B5:83:AE:16:58`. Every update will carry the same one.
 
 **Good to know**
 
