@@ -10,7 +10,9 @@ for Android phones and tablets.
   included. Write it down and keep it somewhere safe.
 - **Puts them where you want:** Proton Drive, your own server (SFTP), Google Drive, OneDrive, Dropbox, MEGA, or any other
   cloud that [rclone](https://rclone.org) knows. Or only on a drive of your own.
-- **Gives them back:** a single file or everything, in a new folder or where it was.
+- **Gives them back:** a single file or everything, in a new folder or where it was. Pictures can be looked at first,
+  straight out of the locked backup.
+- **Tells you when there's a new version:** once a day, one notification. Nothing installs itself.
 - **Keeps folders in sync** with the cloud, if you like.
 
 Free to use. Made by The Sleepy Labs.
@@ -146,11 +148,14 @@ If they're different, delete the file and download it again.
 
 ## Update
 
-Download the new version and do the same as the first time. Your settings, password and backups stay.
+Sleepy Vault tells you when a new version is out (from 1.1.1 on; switch it off in Settings). Download the new version and do
+the same as the first time. Your settings, password and backups stay.
 
 - **AppImage and the Windows .exe without installer:** put the new file in the place of the old one, with the **same
   name** (browsers like to add "(1)" to it), and open it once.
 - **Mac:** choose **Replace** when you drag it to Applications. You may have to switch Full Disk Access off and on again.
+- **Android:** open the new `Sleepy-Vault-Android.apk` and tap **Update**.
+- **Several computers sharing one settings file:** update all of them. An older version drops the newer choices when it saves.
 
 ## Uninstall
 
@@ -167,6 +172,8 @@ Your backups, settings and password key always stay. Delete them yourself if you
 Nothing passes through us. The app sends your backups straight to the places you choose, and has no account, ads or tracking.
 To reach a cloud it uses rclone. If your computer doesn't have that, the app fetches it from rclone's own page on GitHub when you
 connect a cloud.
+To see whether a new version is out, the app asks GitHub once a day for this page's newest release; nothing about you or your
+files is sent. Switch it off in Settings.
 
 ## Good to know
 
